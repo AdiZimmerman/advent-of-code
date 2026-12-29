@@ -25,5 +25,12 @@ def algorithm(seed, start, length):
         end = len(buf)
     return ''.join(buf[start-1:start-1+length])
 
-print(algorithm(seed,start,length))
+def part_one():
+    return algorithm(seed,start,length)
+
+def part_two():
+    return 'TODO'
+
+print("1)", part_one())
+print("2)", part_two())
 
